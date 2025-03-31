@@ -1,8 +1,11 @@
-Link to the Culinary Leve Packs that are used for these imports:  
+Link to the Culinary Leve Packs that are calculated to be the most optimal route for getting to the suggested levels:  
 -> [Lv. 15-70 Cul](https://docs.google.com/spreadsheets/d/1zL5XrqwMej9RKTcGslVg3by5OnpKWxf_wStcZT97N-Q/edit?gid=607487925#gid=607487925)  
 -> [Lv. 70-80 Cul](https://docs.google.com/spreadsheets/d/1N9xuu58vLTMyfMgucL7dWGZYcIPlET6nBw3msVg9wdg/edit?gid=1337802787#gid=1337802787)  
 -> [Lv. 80-90 Cul](https://docs.google.com/spreadsheets/d/13OAM-DfpTYsJn5bUFG_io7qFhcWuYYiGhqMgMGsQERw/edit?gid=1768564847#gid=1768564847)  
 -> [Lv. 90-100 Cul](https://docs.google.com/spreadsheets/d/1oNZp42HiPXhUW0lZt-qeQIOGzGTyC53PirulC5BDLCg/edit?gid=1768564847#gid=1768564847)  
+
+Just press the dropdown, copy the contents and import here in the worklist
+![image](https://github.com/user-attachments/assets/78d431c2-cce3-4a43-a4ac-a08c105a3bc1)
 
 
 <details>
