@@ -12,7 +12,72 @@ Just press the dropdown, copy the contents and import here in the worklist
 <summary>Lv. 15-70</summary>
 
 ```
-
+{
+  "Name": "Crp Lv. 15-70",
+  "CreatedAt": "2025-03-31T09:52:48.0114672-04:00",
+  "Entries": [
+    {
+      "LeveID": 42,
+      "InputValue": 2,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 46,
+      "InputValue": 5,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 62,
+      "InputValue": 4,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 74,
+      "InputValue": 3,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 80,
+      "InputValue": 2,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 910,
+      "InputValue": 2,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 916,
+      "InputValue": 1,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 921,
+      "InputValue": 2,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 928,
+      "InputValue": 2,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 1238,
+      "InputValue": 2,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 1243,
+      "InputValue": 2,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 1246,
+      "InputValue": 5,
+      "ItemAmount": 0
+    }
+  ]
+}
 ```
 
 </details>
