@@ -86,7 +86,32 @@ Just press the dropdown, copy the contents and import here in the worklist
 <summary>Lv. 70-80</summary>
 
 ```
-
+{
+  "Name": "Crp Lv. 70-80",
+  "CreatedAt": "2025-03-31T09:54:37.4126462-04:00",
+  "Entries": [
+    {
+      "LeveID": 1405,
+      "InputValue": 3,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 1408,
+      "InputValue": 3,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 1411,
+      "InputValue": 3,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 1414,
+      "InputValue": 5,
+      "ItemAmount": 0
+    }
+  ]
+}
 ```
 
 </details>
@@ -95,7 +120,27 @@ Just press the dropdown, copy the contents and import here in the worklist
 <summary>Lv. 80-90</summary>
 
 ```
-
+{
+  "Name": "Crp Lv. 80-90",
+  "CreatedAt": "2025-03-31T09:56:00.5441939-04:00",
+  "Entries": [
+    {
+      "LeveID": 1569,
+      "InputValue": 15,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 1573,
+      "InputValue": 6,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 1574,
+      "InputValue": 10,
+      "ItemAmount": 0
+    }
+  ]
+}
 ```
 
 </details>
@@ -104,7 +149,32 @@ Just press the dropdown, copy the contents and import here in the worklist
 <summary>Lv. 90-100</summary>
 
 ```
-
+{
+  "Name": "Crp Lv. 90-100",
+  "CreatedAt": "2025-03-31T09:58:33.4860907-04:00",
+  "Entries": [
+    {
+      "LeveID": 1688,
+      "InputValue": 10,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 1691,
+      "InputValue": 11,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 1694,
+      "InputValue": 5,
+      "ItemAmount": 0
+    },
+    {
+      "LeveID": 1696,
+      "InputValue": 5,
+      "ItemAmount": 0
+    }
+  ]
+}
 ```
 
 </details>
